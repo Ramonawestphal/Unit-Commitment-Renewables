@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Data outputs
+results/tables/*.csv
+results/tables/*.xlsx
+results/figures/*.png
+
+# OS / IDE
+.vscode/
+.DS_Store
+
+# Gurobi logs
+*.log
